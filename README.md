@@ -49,7 +49,7 @@ Google Ads has client accounts, which hold campaigns, and manager accounts (MCC)
 
 Google asks for one permission, and it covers both reading performance and changing a campaign. Google does not split the two.
 
-> So the split is HeyMetra's: every write goes to the approval queue and shows you the exact change before anything is sent. Turning the write capability off on the connection is the stronger version of the same thing.
+> So the split is HeyMetra's: a change goes through only on a connection allowed to make changes, and your assistant asks you before each one. Turning the write capability off on the connection is the stronger version of the same thing.
 
 **4. Add HeyMetra to the assistant you use**
 
@@ -174,23 +174,23 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
 | **Included with the connection** | What HeyMetra needs to set the connection up, and nothing more. It cannot be switched off on its own; to withdraw it, remove the connection. | No, read only |
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards. | Yes — every change waits for your approval |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards. | Yes — your AI assistant asks you before each change |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
-Anything that would change something comes back as a proposal you approve. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
+Your AI assistant asks you before anything that would change something. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
 
 ## When something goes wrong
 
@@ -223,7 +223,7 @@ Anything that would change something comes back as a proposal you approve. Nothi
 
 ## What HeyMetra reads from Google Ads
 
-In beta. Sign in with the Google account that already sees the ads and pick the client account; no key to copy. Then ask from your assistant about spend, clicks, conversions and cost per conversion for any period, day by day, by campaign, ad group, keyword or search term. Every answer states the account's currency. When you connect, you choose whether your assistant may also propose changes, such as pausing a campaign or changing its daily budget, and every change it proposes waits for your approval.
+In beta. Sign in with the Google account that already sees the ads and pick the client account; no key to copy. Then ask from your assistant about spend, clicks, conversions and cost per conversion for any period, day by day, by campaign, ad group, keyword or search term. Every answer states the account's currency. When you connect, you choose whether your assistant may also make changes, such as pausing a campaign or changing its daily budget. It asks you before each one.
 
 <details>
 <summary>About Google Ads</summary>
@@ -239,7 +239,7 @@ The reason to read Google Ads through HeyMetra rather than through a server that
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
